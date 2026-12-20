@@ -22,7 +22,13 @@ function ResearchHandler(db) {
                 res.write("<h1>The following is the stock information you requested.</h1>\n\n");
                 res.write("\n\n");
                 if (body) {
-                    res.write(body);
+                    res.write(String(body).replace(/[&<>"']/g, (character) => ({
+                        "&": "&amp;",
+                        "<": "&lt;",
+                        ">": "&gt;",
+                        "\"": "&quot;",
+                        "'": "&#39;"
+                    })[character]));
                 }
                 return res.end();
             });
