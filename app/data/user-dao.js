@@ -101,6 +101,9 @@ function UserDAO(db) {
     };
 
     this.getUserByUserName = (userName, callback) => {
+        if (typeof userName !== "string") {
+            return callback(new Error("Invalid username"), null);
+        }
         usersCol.findOne({
             userName: userName
         }, callback);
