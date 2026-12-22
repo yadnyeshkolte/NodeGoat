@@ -60,6 +60,9 @@
     "should": "^8.3.1",
     "zaproxy": "^0.2.0"
   },
+  "overrides": {
+    "js-yaml": "3.15.2"
+  },
   "repository": "https://github.com/OWASP/NodejsGoat",
   "license": "Apache 2.0"
 }
