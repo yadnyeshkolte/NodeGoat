@@ -60,6 +60,9 @@
     "should": "^8.3.1",
     "zaproxy": "^0.2.0"
   },
+  "overrides": {
+    "websocket-extensions": "0.1.4"
+  },
   "repository": "https://github.com/OWASP/NodejsGoat",
   "license": "Apache 2.0"
 }
